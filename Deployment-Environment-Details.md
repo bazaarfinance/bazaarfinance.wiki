@@ -1,7 +1,7 @@
 ## Kovan Testnet
 
 ```
-vault factory contract: 0x654F5866df7a1a0aeA56C6f1e4184F0FB19cf166
+vault factory deployed at: 0x654F5866df7a1a0aeA56C6f1e4184F0FB19cf166
 bDAI deployed at: 0x53AA4E65108775c34d6B251F18a513a2A0f9aFa0
 Vault deployed at: 0x11cd45F073E6b855C3871c6Fc68b2027cd71Ab26
 aDAI Address: 0xdCf0aF9e59C002FA3AA091a46196b37530FD48a8
